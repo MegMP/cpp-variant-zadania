@@ -2,7 +2,6 @@
 
 **Standard:** C++17  
 **CMake:** ≥ 3.12  
-**Materiały:** [`materialy_variant.md`](../materialy_variant.md)
 
 | Folder      | Poziom         | Temat                                                  |
 | ----------- | -------------- | ------------------------------------------------------ |
